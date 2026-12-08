@@ -1,0 +1,14 @@
+﻿  Aplicacion.cpp
+  Filosofos.cpp
+  InfoSistema.cpp
+  main.cpp
+  Memoria.cpp
+  Planificador.cpp
+  Proceso.cpp
+  Simulador.cpp
+  VistaFilosofos.cpp
+  VistaMemoria.cpp
+  Vistas.cpp
+  Widgets.cpp
+  Generando código...
+  Simulador de gestión de espacio de memoria.vcxproj -> E:\VisualStudio\Simulador de gestión de espacio de memoria\x64\Debug\Simulador de gestión de espacio de memoria.exe
